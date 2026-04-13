@@ -1,0 +1,42 @@
+{
+  "name": "claude-crisp",
+  "version": "1.0.0",
+  "description": "Eliminate verbose filler language from Claude Code responses by injecting terse-response rules into CLAUDE.md",
+  "type": "module",
+  "bin": {
+    "claude-crisp": "./src/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "terse",
+    "verbose",
+    "CLAUDE.md",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/futuregridtechnologies/claude-crisp.git"
+  },
+  "homepage": "https://github.com/futuregridtechnologies/claude-crisp#readme",
+  "bugs": {
+    "url": "https://github.com/futuregridtechnologies/claude-crisp/issues"
+  },
+  "author": "Rishi Singhal",
+  "license": "MIT",
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  }
+}
